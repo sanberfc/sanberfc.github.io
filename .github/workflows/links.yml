@@ -1,0 +1,47 @@
+name: Links con vista previa
+
+# Arma las páginas cortas (/j/..., /p/..., /rankings/...) con los datos de la web
+# y las publica en GitHub Pages. Corre todos los días a las 6 de la mañana (Argentina),
+# cada vez que se sube un cambio, y a mano desde Actions → "Run workflow".
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Generar páginas e imágenes
+        run: python build/generar.py
+        env:
+          SITE_URL: https://pablobentivegne.github.io/sanbernardofutbol
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
