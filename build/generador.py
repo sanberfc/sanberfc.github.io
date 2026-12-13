@@ -270,7 +270,7 @@ SECCIONES = [  # carpeta, destino en la web (?tab=...&sub=...), título, descrip
     ('arbol', 'tab=arbol', 'Árbol genealógico', 'Quién trajo a quién en la historia de San Bernardo.', ''),
     ('arbol/camadas', 'tab=arbol&sub=camadas', 'Camadas por año', 'Los que llegaron a San Bernardo cada año.', 'ÁRBOL GENEALÓGICO'),
     ('cronicas', 'tab=cronicas', 'Crónicas', 'Las crónicas de los partidos de San Bernardo.', ''),
-    ('cronicas/por-partido', 'tab=cronicas&sub=por-partido', 'Crónicas por partido', 'Las crónicas de San Bernardo ordenadas partido por partido.', 'CRÓNICAS'),
+    ('cronicas/por-partido', 'tab=cronicas&sub=por-partido', 'Por partido', 'Las crónicas de San Bernardo ordenadas partido por partido.', 'CRÓNICAS'),
     ('camisetas', 'tab=camisetas', 'Camisetas', 'Quién se lleva las camisetas a lavar después de cada partido.', ''),
 ]
 
