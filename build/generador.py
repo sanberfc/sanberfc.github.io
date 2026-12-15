@@ -260,6 +260,7 @@ SECCIONES = [  # carpeta, destino en la web (?tab=...&sub=...), título, descrip
     ('rankings/expulsiones', 'tab=rankings&sub=expulsiones', 'Expulsiones', 'Los que más rojas vieron en San Bernardo.', 'RANKINGS'),
     ('rankings/penales', 'tab=rankings&sub=penales', 'Goles de penal', 'Los que más goles de penal hicieron en San Bernardo.', 'RANKINGS'),
     ('rankings/tiros-libres', 'tab=rankings&sub=tiros-libres', 'Goles de tiro libre', 'Los que más goles de tiro libre hicieron en San Bernardo.', 'RANKINGS'),
+    ('rankings/goleador-del-anio', 'tab=rankings&sub=goleador-del-anio', 'Goleador del año', 'Quién fue el máximo goleador de San Bernardo cada año, y cuántas veces lo fue cada uno.', 'RANKINGS'),
     ('rankings/arqueros', 'tab=rankings&sub=arqueros', 'Arqueros', 'Los arqueros de San Bernardo: partidos, goles recibidos y vallas invictas.', 'RANKINGS'),
     ('arqueros', 'tab=rankings&sub=arqueros', 'Arqueros', 'Los arqueros de San Bernardo: partidos, goles recibidos y vallas invictas.', 'RANKINGS'),
     ('partidos', 'tab=partidos', 'Partidos', 'Todos los partidos de San Bernardo desde 2007.', ''),
